@@ -1,0 +1,33 @@
+.slider {
+  padding: 1.5rem;
+  border-radius: 14px;
+  background-color: var(--surface);
+}
+
+.habit {
+  margin: 0 0 1rem 0;
+  font-size: 1.35rem;
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+.slider button {
+  margin-right: 0.4rem;
+  padding: 0.35rem 0.85rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background-color: var(--page);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.slider button:hover {
+  background-color: var(--bubble);
+}
+
+.position {
+  color: var(--muted);
+  font-size: 0.9rem;
+}

@@ -1,0 +1,32 @@
+.item {
+  border-bottom: 1px solid var(--line);
+}
+
+.item h3 {
+  margin: 0;
+}
+
+.control {
+  width: 100%;
+  padding: 0.9rem 0;
+  border: none;
+  background-color: transparent;
+  color: var(--text);
+  font-family: inherit;
+  font-size: 1.05rem;
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+}
+
+.control:hover {
+  text-decoration: underline;
+}
+
+.panel {
+  padding: 0 0 0.75rem 1.1rem;
+}
+
+.panel p {
+  margin-top: 0;
+}

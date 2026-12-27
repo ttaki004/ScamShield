@@ -1,0 +1,42 @@
+.intro,
+.demo {
+  display: inline-block;
+  vertical-align: top;
+  width: 48%;
+  min-width: 280px;
+}
+
+.intro {
+  margin-right: 3%;
+  padding-top: 1.25rem;
+}
+
+.intro h1 {
+  font-size: 3.2rem;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+}
+
+.demo {
+  min-height: 19rem;
+}
+
+.demo blockquote {
+  font-size: 1.2rem;
+}
+
+.reveal {
+  padding: 0.6rem 1.15rem;
+  border: none;
+  border-radius: 10px;
+  background-color: var(--highlight);
+  color: var(--on-highlight);
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.reveal:hover {
+  text-decoration: underline;
+}

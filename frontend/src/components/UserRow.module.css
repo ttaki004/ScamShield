@@ -1,0 +1,28 @@
+.row {
+  padding: 1.1rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.row h3,
+.row p {
+  margin: 0 0 0.4rem 0;
+}
+
+.row form {
+  max-width: 24rem;
+  margin-top: 0.75rem;
+  padding: 1.1rem;
+  border-radius: 12px;
+  background-color: var(--surface);
+}
+
+.row label {
+  display: block;
+  margin-bottom: 0.3rem;
+}
+
+.row input[type="text"],
+.row input[type="password"] {
+  width: 100%;
+  margin-bottom: 0.9rem;
+}

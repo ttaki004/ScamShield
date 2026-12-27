@@ -1,0 +1,207 @@
+/* DM Sans is in the project, so it works without the internet. */
+@font-face {
+  font-family: "DM Sans";
+  src: url("./fonts/DMSans.ttf");
+  font-weight: 100 900;
+}
+
+/* Light mode */
+:root {
+  --page: #ffffff;
+  --surface: #f2f5fa;
+  --bubble: #e4ebf7;
+  --text: #18223a;
+  --muted: #55617a;
+  --line: #dbe1eb;
+  --button: #18223a;
+  --button-hover: #35425f;
+  --on-button: #ffffff;
+  --highlight: #ffe14a;
+  --on-highlight: #18223a;
+  --alarm: #b3202a;
+  --on-alarm: #ffffff;
+  --calm: #146048;
+  --focus: #2f6fde;
+}
+
+/* Dark mode: only the colors change */
+html.dark {
+  color-scheme: dark;
+  --page: #121a2b;
+  --surface: #1c2740;
+  --bubble: #283655;
+  --text: #eef2fa;
+  --muted: #a9b5cc;
+  --line: #33415f;
+  --button: #ffe14a;
+  --button-hover: #fff0a0;
+  --on-button: #18223a;
+  --alarm: #ff9095;
+  --on-alarm: #18223a;
+  --calm: #6ed8b0;
+  --focus: #8db4ff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 100%;
+}
+
+/* Set by the "Larger text" button. All sizes use rem. */
+html.large {
+  font-size: 125%;
+}
+
+body {
+  margin: 0;
+  background-color: var(--page);
+  color: var(--text);
+  font-family: "DM Sans", "Segoe UI", Helvetica, sans-serif;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+.container,
+main {
+  max-width: 66rem;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+main {
+  min-height: 60vh;
+  padding-top: 2.75rem;
+}
+
+/* Text */
+h1,
+h2,
+h3 {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+h1 {
+  margin: 0 0 0.6rem 0;
+  font-size: 2.3rem;
+}
+
+h2 {
+  margin: 3.5rem 0 0.9rem 0;
+  font-size: 1.5rem;
+}
+
+p,
+li {
+  max-width: 42rem;
+}
+
+li {
+  margin-bottom: 0.4rem;
+}
+
+a {
+  color: var(--text);
+  text-underline-offset: 3px;
+}
+
+mark {
+  padding: 0.1rem 0.2rem;
+  border-radius: 4px;
+  background-color: var(--highlight);
+  color: var(--on-highlight);
+}
+
+/* Forms */
+input[type="text"],
+input[type="password"],
+input[type="date"],
+textarea,
+select {
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--muted);
+  border-radius: 10px;
+  background-color: var(--page);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.button {
+  display: inline-block;
+  margin: 0.25rem 0.5rem 0.25rem 0;
+  padding: 0.6rem 1.15rem;
+  border: 1px solid var(--button);
+  border-radius: 10px;
+  background-color: var(--button);
+  color: var(--on-button);
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.4;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.button:hover {
+  background-color: var(--button-hover);
+}
+
+.button.secondary {
+  border-color: var(--line);
+  background-color: var(--page);
+  color: var(--text);
+}
+
+.button.secondary:hover {
+  background-color: var(--surface);
+}
+
+.button.danger {
+  border-color: var(--line);
+  background-color: var(--page);
+  color: var(--alarm);
+}
+
+.button.danger:hover {
+  border-color: var(--alarm);
+  background-color: var(--alarm);
+  color: var(--on-alarm);
+}
+
+.button:disabled {
+  border-color: var(--line);
+  background-color: var(--surface);
+  color: var(--muted);
+  cursor: default;
+}
+
+/* Small note next to a title, such as "Your report" */
+.label {
+  display: inline-block;
+  margin-left: 0.5rem;
+  padding: 0.1rem 0.55rem;
+  border-radius: 8px;
+  background-color: var(--bubble);
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
+.error {
+  color: var(--alarm);
+  font-weight: 500;
+}

@@ -1,0 +1,20 @@
+.emergency {
+  margin-top: 1.25rem;
+  padding: 1.5rem;
+  border-radius: 14px;
+  background-color: var(--highlight);
+  color: var(--on-highlight);
+}
+
+.emergency h2 {
+  margin-top: 0;
+}
+
+.emergency p {
+  margin-bottom: 0;
+}
+
+.task {
+  display: block;
+  padding: 0.4rem 0;
+}

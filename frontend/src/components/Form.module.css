@@ -1,0 +1,41 @@
+.form {
+  max-width: 38rem;
+}
+
+.form label,
+.form legend {
+  display: block;
+  margin-top: 1.5rem;
+  font-weight: 500;
+}
+
+.form fieldset {
+  margin: 1.5rem 0 0 0;
+  padding: 0;
+  border: none;
+}
+
+.form legend {
+  margin: 0;
+  padding: 0;
+}
+
+.form .choice {
+  margin-top: 0.6rem;
+  font-weight: normal;
+}
+
+.form textarea,
+.form input[type="text"],
+.form input[type="password"],
+.form select,
+.form input[type="date"] {
+  width: 100%;
+  margin-top: 0.4rem;
+}
+
+.hint {
+  margin: 0.2rem 0 0 0;
+  font-size: 0.9rem;
+  color: var(--muted);
+}

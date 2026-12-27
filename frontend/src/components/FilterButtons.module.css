@@ -1,0 +1,26 @@
+.filters {
+  margin: 1.25rem 0;
+}
+
+.button,
+.active {
+  margin: 0 0.4rem 0.5rem 0;
+  padding: 0.35rem 0.85rem;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background-color: var(--page);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.button:hover {
+  background-color: var(--surface);
+}
+
+.active {
+  border-color: var(--button);
+  background-color: var(--button);
+  color: var(--on-button);
+}

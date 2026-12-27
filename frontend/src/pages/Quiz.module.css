@@ -1,0 +1,7 @@
+.right {
+  color: var(--calm);
+}
+
+.wrong {
+  color: var(--alarm);
+}

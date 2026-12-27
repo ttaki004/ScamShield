@@ -1,0 +1,28 @@
+/* Two cards share a row when there is room. min-width moves the second card
+   to its own row on a phone. */
+.card {
+  display: inline-block;
+  vertical-align: top;
+  width: 47%;
+  min-width: 280px;
+  min-height: 9.5rem;
+  margin: 0 2% 1.1rem 0;
+  padding: 1.25rem;
+  border-radius: 14px;
+  background-color: var(--surface);
+}
+
+.card h2 {
+  margin: 0 0 0.3rem 0;
+  font-size: 1.2rem;
+}
+
+.card p {
+  margin: 0;
+}
+
+.card .channel {
+  margin-top: 0.4rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
